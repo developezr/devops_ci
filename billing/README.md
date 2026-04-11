@@ -41,4 +41,3 @@ for local use:
 4. Open your browser and go to url: http://localhost:7080/swagger-ui/index.html
 choose the correct port that you see on log at startup process
 
-5. Esto es un cambio
